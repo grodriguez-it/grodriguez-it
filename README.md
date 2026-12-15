@@ -21,7 +21,6 @@
 <div>
 <h3 align="Center">Lenguajes y Herramientas:</h3>  
 <p align="center">
-  <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/html5/html5-original.svg" style="height: 4rem" alt="HTML5" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" style="height: 4rem" alt="Git" />
   <img src="https://images.icon-icons.com/3685/PNG/512/github_logo_icon_229278.png" style="height: 4rem" alt="Icono" />
