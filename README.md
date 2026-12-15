@@ -24,7 +24,7 @@
   <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/html5/html5-original.svg" style="height: 4rem" alt="HTML5" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" style="height: 4rem" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/github/default.svg" style="height: 4rem" alt="Icono" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/github/light.svg" style="height: 4rem" alt="Icono" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/githubactions/githubactions-original.svg" style="height: 4rem" alt="GitHub Actions" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/docker/docker-original.svg" style="height: 4rem" alt="Docker" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" style="height: 4rem" alt="Python" />
