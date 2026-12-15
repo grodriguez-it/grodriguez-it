@@ -23,7 +23,7 @@
 <p align="center">
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/html5/html5-original.svg" style="height: 4rem"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/git/git-original.svg" style="height: 4rem"/>
-  <img src="https://img.icons8.com/?size=100&id=d7iNUYuimOnF&format=png&color=FFFFFF" style="height: 4rem"/>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/500px-GitHub_Invertocat_Logo.svg.png" style="height: 4rem"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/githubactions/githubactions-original.svg" style="height: 4rem"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/docker/docker-original.svg" style="height: 4rem"/>
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/python/python-original.svg"  style="height: 4rem"/>
@@ -36,6 +36,7 @@
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" style="height: 4rem" />
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/azure/azure-original.svg" style="height: 4rem" />
   <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/googlecloud/googlecloud-original.svg" style="height: 4rem" />
+</p>
 </p>
 </div>
 <br>
